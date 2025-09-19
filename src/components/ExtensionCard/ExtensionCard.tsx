@@ -37,10 +37,16 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
         >
           Remove
         </Button>
-        <Switch checked={extension.isActive} onChange={handleToggle} aria-label = {`Toggle ${extension.name}`}/>
+        <Switch
+          checked={extension.isActive}
+          onChange={handleToggle}
+          aria-label={`Toggle ${extension.name}`}
+        />
       </div>
     </Card>
   );
 });
+
+ExtensionCard.displayName = 'ExtensionCard'
 
 export default ExtensionCard;
