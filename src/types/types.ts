@@ -6,4 +6,3 @@ export interface Extension{
 }
 
 export type FilterTypes = 'all' | 'active' | 'inactive';
-
