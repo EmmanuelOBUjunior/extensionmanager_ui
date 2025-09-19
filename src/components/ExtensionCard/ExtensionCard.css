@@ -1,11 +1,11 @@
 .extension-card{
     border-radius: 20px;
-    height: 100%;
-}
-.extension-card{
-    display: flex;
+    /* height: 100%; */
 }
 
+.extension-card .ant-meta-data{
+    margin-bottom: 30px;
+}
 
 .extension-description{
     margin: 0;
