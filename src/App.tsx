@@ -34,6 +34,8 @@ function App() {
     {key: 'inactive', label: 'Inactive'}
   ]
 
+  const filteredExtensions = extensions.filter((extension:any) => activeFilter === 'all'? true:activeFilter === 'active'? extension.isActive: !extension.isActive)
+
   console.log("Extensions:", extensions);
   return (
     <>
