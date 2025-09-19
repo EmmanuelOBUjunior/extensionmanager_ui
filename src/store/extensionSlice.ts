@@ -19,9 +19,9 @@ export const extensionSlice = createSlice({
             state.extensions = state.extensions.filter(extension =>extension.name !== action.payload)
         },
         toggleActive: (state, action:PayloadAction<{name: string; checked:boolean}>)=>{
-            const ext = state.extensions.find(extension =>extension.name === action.payload.name)
-            if(ext){
-                ext.isActive = action.payload.checked
+            const extension:Extension | undefined = state.extensions.find(ext =>ext.name === action.payload.name)
+            if(extension){
+                extension.isActive = action.payload.checked
             }
 
         }
