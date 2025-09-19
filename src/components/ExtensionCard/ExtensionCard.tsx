@@ -10,7 +10,7 @@ interface ExtensionCardProps {
 }
 const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
   const dispatch = useDispatch();
-
+  console.log(extension.logo)
   const handleRemoveExtension = useCallback(() => {
     dispatch(removeExtension(extension.name));
   }, [extension.name, dispatch]);
@@ -24,7 +24,7 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
   return (
     <Card className="extension-card">
       <Card.Meta
-        avatar={<Avatar src={extension.logo} alt={`${extension.name} logo`} />}
+        avatar={<Avatar src={extension.logo} alt={`${extension.name} logo`}/>}
         title={extension.name}
         className="ant-meta-data"
         description={
