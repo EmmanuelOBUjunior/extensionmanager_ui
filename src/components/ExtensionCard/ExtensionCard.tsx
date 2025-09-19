@@ -3,6 +3,7 @@ import type { Extension } from "../../types/types";
 import { Avatar, Button, Card, Switch } from "antd";
 import { useDispatch } from "react-redux";
 import { removeExtension, toggleActive } from "../../store/extensionSlice";
+import './ExtensionCard.css'
 
 interface ExtensionCardProps {
   extension: Extension;
