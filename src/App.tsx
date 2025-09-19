@@ -15,10 +15,17 @@ import logo from "./assets/images/logo.svg";
 import { useState } from "react";
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
 import { useSelector } from "react-redux";
+import { useDispatch } from "react-redux";
+import { removeExtension } from "./extensionSlice";
 
 function App() {
   const [lightTheme, setLightTheme] = useState(false);
   const extensions = useSelector((state: any) => state.extensions.extensions);
+  const dispatch = useDispatch()
+
+  const handleRemoveExtension=(name:string)=>{
+    dispatch(removeExtension(name))
+  }
 
   console.log("Extensions:", extensions);
   return (
@@ -207,6 +214,7 @@ function App() {
                         borderRadius: "40px",
                         border: "1px solid #888888",
                       }}
+                      onClick={()=>handleRemoveExtension(extension.name)}
                     >
                       Remove
                     </Button>
