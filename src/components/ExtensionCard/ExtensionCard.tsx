@@ -1,6 +1,6 @@
 import { memo, useCallback } from "react";
 import type { Extension } from "../../types/types";
-import { Avatar, Button, Card } from "antd";
+import { Avatar, Button, Card, Switch } from "antd";
 import { useDispatch } from "react-redux";
 import { removeExtension, toggleActive } from "../../store/extensionSlice";
 
@@ -37,6 +37,7 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
         >
           Remove
         </Button>
+        <Switch checked={extension.isActive} onChange={handleToggle} aria-label = {`Toggle ${extension.name}`}/>
       </div>
     </Card>
   );
