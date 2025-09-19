@@ -191,7 +191,7 @@ function App() {
               </div>
             </div>
             <Row gutter={[16, 16]} justify="start">
-              {extensions.map((extension:any, index:number)=>(
+              {filteredExtensions.map((extension:any, index:number)=>(
                 <Col key={index} xs={24} md={8}>
                 <Card style={{ borderRadius: "20px" }}>
                   <Card.Meta
