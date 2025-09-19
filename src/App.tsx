@@ -16,7 +16,7 @@ import { useState } from "react";
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
 import { useSelector } from "react-redux";
 import { useDispatch } from "react-redux";
-import { removeExtension, toggleActive } from "./extensionSlice";
+import { removeExtension, toggleActive } from "./store/extensionSlice";
 
 function App() {
   const [lightTheme, setLightTheme] = useState(false);

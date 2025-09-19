@@ -1,5 +1,5 @@
 import {createSlice} from '@reduxjs/toolkit';
-import extensionsList from '../data.json';
+import extensionsList from '../../data.json';
 
 const initialState = {
     extensions: extensionsList
