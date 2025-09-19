@@ -9,7 +9,9 @@ export const extensionSlice = createSlice({
     name: 'extensions',
     initialState,
     reducers:{
-        removeExtension: (state, action)=>{}
+        removeExtension: (state, action)=>{
+            state.extensions = state.extensions.filter(extension =>extension.name !== action.payload)
+        }
     }
 })
 
