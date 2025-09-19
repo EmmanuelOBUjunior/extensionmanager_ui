@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import { useMemo } from 'react';
+import React, { useMemo } from 'react';
 import { Content } from 'antd/es/layout/layout';
 import { Row, Col } from 'antd';
 import { useSelector } from 'react-redux';
@@ -8,10 +8,6 @@ import FilterButtons from '../FilterButtons/FilterButtons';
 import ExtensionCard from '../ExtensionCard/ExtensionCard';
 import './ExtensionList.css';
 import type { Extension } from '../../types/types';
-
-// interface ExtensionListProps {
-//   lightTheme: boolean;
-// }
 
 const ExtensionList= () => {
   const extensions = useSelector((state: any) => state.extensions.extensions);
