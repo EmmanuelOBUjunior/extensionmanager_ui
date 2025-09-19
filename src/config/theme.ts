@@ -4,7 +4,7 @@ const COLORS = {
   light: {
     primary: "hsl(3, 71%, 56%)",
     primaryHover: "hsl(3, 77%, 44%)",
-    seconday: "hsl(225, 23%, 24%)",
+    default: "hsl(0, 0%, 93%)",
     secondaryHover: "hsl(226, 11%, 37%)",
     background: "hsl(200, 60%, 99%)",
     text: "hsl(227, 75%, 14%)",
@@ -16,8 +16,8 @@ const COLORS = {
   dark: {
     primary: "hsl(3, 86%, 64%)",
     primaryHover: "hsl(3, 71%, 56%)",
-    secondary: "hsl(226, 11%, 37%)",
-    secondaryHover: "hsl(0, 0%, 78%)",
+    default: "hsl(226, 11%, 37%)",
+    secondaryHover: "hsl(0, 0%, 60%)",
     background: "hsl(227, 75%, 14%)",
     text: "hsl(200, 60%, 99%)",
     textSecondary: "hsl(0, 0%, 78%)",
@@ -45,6 +45,12 @@ export const getThemeConfig = (lightTheme: boolean): ThemeConfig => {
         colorPrimaryTextActive: lightTheme
           ? "hsl(0, 0%, 93%)"
           : "hsl(226, 11%, 37%)",
+        defaultBg: colors.default,
+        defaultHoverBg: colors.secondaryHover,
+        defaultColor: colors.text,
+        defaultHoverColor: colors.text,
+        defaultBorderColor: 'transparent',
+        defaultHoverBorderColor: 'transparent'
       },
       Card: {
         padding: 10,
