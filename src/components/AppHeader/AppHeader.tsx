@@ -3,6 +3,7 @@ import { memo } from "react";
 import logo from "../../assets/images/logo.svg";
 import { Button } from "antd";
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
+import './AppHeader.css'
 
 interface AppHeaderProps{
     lightTheme?: boolean;

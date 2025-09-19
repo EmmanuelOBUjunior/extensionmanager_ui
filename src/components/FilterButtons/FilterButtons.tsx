@@ -1,6 +1,7 @@
 import { memo } from "react";
 import type { FilterTypes } from "../../types/types";
 import { Button } from "antd";
+import './FilterButtons.css'
 
 interface FilterButtonsProps {
   activeFilter: FilterTypes;
