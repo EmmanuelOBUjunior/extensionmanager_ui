@@ -16,7 +16,7 @@ const COLORS = {
   dark: {
     primary: "hsl(3, 86%, 64%)",
     primaryHover: "hsl(3, 71%, 56%)",
-    default: "hsl(226, 11%, 37%)",
+    default: "hsla(226, 20%, 21%, 1.00)",
     secondaryHover: "hsl(0, 0%, 60%)",
     background: "hsl(227, 75%, 14%)",
     text: "hsl(200, 60%, 99%)",
