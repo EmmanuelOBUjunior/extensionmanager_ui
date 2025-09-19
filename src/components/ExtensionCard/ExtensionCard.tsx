@@ -48,7 +48,11 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(
                 Button: {
                   defaultHoverBg: lightTheme
                     ? "hsl(3, 77%, 44%)"
-                    : 'hsl(3, 71%, 56%)",',
+                    : "hsl(3, 71%, 56%)",
+                  defaultHoverBorderColor: "transparent",
+                  defaultHoverColor: lightTheme
+                    ? "hsl(200, 60%, 99%)"
+                    : "hsl(227, 75%, 14%)",
                 },
               },
             }}
