@@ -21,3 +21,7 @@
     border-radius: 40px;
     border: 1px solid #888888;
 }
+
+.remove-btn:hover{
+    background-color: white;
+}
