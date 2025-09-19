@@ -1,33 +1,45 @@
-import { memo, useCallback } from "react"
-import type { Extension } from "../../types/types"
-import { Avatar, Card } from "antd"
-import { useDispatch } from "react-redux"
-import { removeExtension, toggleActive } from "../../store/extensionSlice"
+import { memo, useCallback } from "react";
+import type { Extension } from "../../types/types";
+import { Avatar, Button, Card } from "antd";
+import { useDispatch } from "react-redux";
+import { removeExtension, toggleActive } from "../../store/extensionSlice";
 
-interface ExtensionCardProps{
-    extension:Extension
+interface ExtensionCardProps {
+  extension: Extension;
 }
-const ExtensionCard:React.FC<ExtensionCardProps> = memo(({extension}) => {
-    const dispatch = useDispatch()
+const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
+  const dispatch = useDispatch();
 
+  const handleRemoveExtension = useCallback(() => {
+    dispatch(removeExtension(extension.name));
+  }, [extension.name, dispatch]);
 
-    const handleRemoveExtension = useCallback(()=>{
-        dispatch(removeExtension(extension.name))
-    },[extension.name, dispatch])
-
-    const handleToggle = useCallback((checked:boolean)=>{
-        dispatch(toggleActive({name:extension.name, checked}))
-    },[dispatch, extension.name])
+  const handleToggle = useCallback(
+    (checked: boolean) => {
+      dispatch(toggleActive({ name: extension.name, checked }));
+    },
+    [dispatch, extension.name]
+  );
   return (
     <Card className="extension-card">
       <Card.Meta
-      avatar= {<Avatar src={extension.logo} alt= {`${extension.name} logo`}/>}
-      title = {extension.name}
-      description= {<p className="extension-description">{extension.description}</p>}
+        avatar={<Avatar src={extension.logo} alt={`${extension.name} logo`} />}
+        title={extension.name}
+        description={
+          <p className="extension-description">{extension.description}</p>
+        }
       />
-      <div></div>
+      <div className="extension-actions">
+        <Button
+          type="default"
+          className="remove-btn"
+          onClick={handleRemoveExtension}
+        >
+          Remove
+        </Button>
+      </div>
     </Card>
-  )
-})
+  );
+});
 
-export default ExtensionCard
+export default ExtensionCard;
