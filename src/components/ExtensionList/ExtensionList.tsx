@@ -9,7 +9,11 @@ import ExtensionCard from '../ExtensionCard/ExtensionCard';
 import './ExtensionList.css';
 import type { Extension } from '../../types/types';
 
-const ExtensionList= () => {
+interface ExtensionListProps{
+  lightTheme?: boolean
+}
+
+const ExtensionList:React.FC<ExtensionListProps> = ({lightTheme}) => {
   const extensions = useSelector((state: any) => state.extensions.extensions);
   const { activeFilter, setActiveFilter, filteredExtensions } = useExtensionFilters(extensions);
 
@@ -24,7 +28,7 @@ const ExtensionList= () => {
   return (
     <Content className="extension-list-content">
       <div className="list-header">
-        <h2 className="list-title">Extensions List</h2>
+        <h2 className={`list-title ${!lightTheme && 'dark'}`}>Extensions List</h2>
         <FilterButtons 
           activeFilter={activeFilter} 
           onFilterChange={setActiveFilter}
