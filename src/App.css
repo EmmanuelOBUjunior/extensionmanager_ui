@@ -4,3 +4,11 @@
   align-items: center;
   padding: 20px;
 }
+
+.app-layout.light{
+  background: linear-gradient(180deg, #EBF2FC 0%, #EEF8F9 100%);
+}
+
+.app-layout.dark {
+  background: linear-gradient(180deg, #040918 0%, #091540 100%);
+}
