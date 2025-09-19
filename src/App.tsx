@@ -28,7 +28,7 @@ function App() {
     dispatch(removeExtension(name))
   }
 
-  const toggleExtensionState = (checked:boolean)=>{
+  const toggleExtensionState = (name, checked:boolean)=>{
     dispatch(toggleActive(checked))
   }
 
