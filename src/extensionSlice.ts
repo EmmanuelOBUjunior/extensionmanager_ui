@@ -13,7 +13,7 @@ export const extensionSlice = createSlice({
             state.extensions = state.extensions.filter(extension =>extension.name !== action.payload)
         },
         toggleActive: (state, action)=>{
-
+            state.extensions = state.extensions.map(extension => ({...extension, isActive:action.payload}))
         }
     }
 })
