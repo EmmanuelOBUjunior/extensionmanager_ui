@@ -26,8 +26,12 @@
   .logo-container{
     gap:4px;
   }
+  .logo-image{
+    width: 24px;
+    height: 24px;
+  }
   .app-title{
-    font-size: 16px;
+    font-size: 12px;
   }
   .theme-toggle-btn{
     padding: 12px 10px;

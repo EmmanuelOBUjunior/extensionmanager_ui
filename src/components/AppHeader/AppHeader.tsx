@@ -19,7 +19,7 @@ const AppHeader:React.FC<AppHeaderProps> = memo(({lightTheme, onToggleTheme}) =>
             alt = "Browser Extension Logo"
             className="logo-image"
             />
-            <h1 className="app-title">Extensions</h1>
+            <p className="app-title">Extensions</p>
         </div>
         <Button
             type='primary'
