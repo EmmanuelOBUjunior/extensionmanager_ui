@@ -58,6 +58,7 @@ export const getThemeConfig = (lightTheme: boolean): ThemeConfig => {
         colorBgContainer: colors.cardBg,
         colorTextHeading: colors.text,
         colorTextDescription: colors.textSecondary,
+        colorBorderSecondary: lightTheme ? "hsl(0, 0%, 93%)" : "hsl(226, 11%, 37%)",
       },
       Switch: {
         colorPrimary: colors.primary,
