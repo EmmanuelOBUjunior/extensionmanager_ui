@@ -28,8 +28,8 @@ function App() {
     dispatch(removeExtension(name))
   }
 
-  const toggleExtensionState = (name, checked:boolean)=>{
-    dispatch(toggleActive(checked))
+  const toggleExtensionState = (name:string,checked:boolean)=>{
+    dispatch(toggleActive({name, checked}))
   }
 
   const filterButtons=[
@@ -225,7 +225,7 @@ function App() {
                     >
                       Remove
                     </Button>
-                    , <Switch checked={extension.isActive} onChange={toggleExtensionState}/>
+                    , <Switch checked={extension.isActive} onChange={()=>toggleExtensionState(extension.name, !extension.isActive)}/>
                   </div>
                 </Card>
               </Col>
