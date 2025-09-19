@@ -20,7 +20,7 @@ import { removeExtension } from "./extensionSlice";
 
 function App() {
   const [lightTheme, setLightTheme] = useState(false);
-  const [activeFilter, setActiveFiter] = useState('all');
+  const [activeFilter, setActiveFilter] = useState('all');
   const extensions = useSelector((state: any) => state.extensions.extensions);
   const dispatch = useDispatch()
 
@@ -47,15 +47,15 @@ function App() {
             },
             Button: {
               colorPrimary: lightTheme
-                ? "hsl(200, 60%, 99%)"
-                : "hsl(226, 11%, 37%)",
+                ? "hsl(3, 71%, 56%)"
+                : "hsl(3, 86%, 64%)",
               primaryColor: lightTheme
-                ? "hsl(227, 75%, 14%)"
-                : "hsl(200, 60%, 99%)",
+                ? "hsl(200, 60%, 99%)"
+                : "hsl(227, 75%, 14%)",
               primaryShadow: "none",
               colorPrimaryHover: lightTheme
-                ? `hsl(217, 61%, 90%)`
-                : `hsl(0, 0%, 78%)`,
+                ? `hsl(3, 77%, 44%)`
+                : `hsl(3, 71%, 56%)`,
               colorPrimaryBorder: lightTheme
                 ? "hsl(3, 71%, 56%)"
                 : "hsl(3, 86%, 64%)",
@@ -173,25 +173,19 @@ function App() {
               >
                 Extensions List
               </h2>
-              <div style={{ display: "flex", gap: "10px" }}>
-                <Button
-                  type="primary"
+              <div style={{ display: "flex", gap: "10px" }}>    
+                {
+                  filterButtons.map((button)=>(
+                    <Button
+                    key={button.key}
+                  type={activeFilter === button.key ? 'primary':'default'}
                   style={{ borderRadius: "40px", border: "1px solid #888888" }}
+                  onClick={()=> setActiveFilter(button.key)}
                 >
-                  All
+                  {button.label}
                 </Button>
-                <Button
-                  type="primary"
-                  style={{ borderRadius: "40px", border: "1px solid #888888" }}
-                >
-                  Active
-                </Button>
-                <Button
-                  type="primary"
-                  style={{ borderRadius: "40px", border: "1px solid #888888" }}
-                >
-                  Inactive
-                </Button>
+                  ))
+                }
               </div>
             </div>
             <Row gutter={[16, 16]} justify="start">
@@ -216,7 +210,7 @@ function App() {
                     }}
                   >
                     <Button
-                      type="primary"
+                      type="default"
                       style={{
                         borderRadius: "40px",
                         border: "1px solid #888888",
