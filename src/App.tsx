@@ -20,12 +20,19 @@ import { removeExtension } from "./extensionSlice";
 
 function App() {
   const [lightTheme, setLightTheme] = useState(false);
+  const [activeFilter, setActiveFiter] = useState('all');
   const extensions = useSelector((state: any) => state.extensions.extensions);
   const dispatch = useDispatch()
 
   const handleRemoveExtension=(name:string)=>{
     dispatch(removeExtension(name))
   }
+
+  const filterButtons=[
+    {key: 'all', label: 'All'},
+    {key:'active', label: 'Active'},
+    {key: 'inactive', label: 'Inactive'}
+  ]
 
   console.log("Extensions:", extensions);
   return (
