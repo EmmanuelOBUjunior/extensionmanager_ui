@@ -19,4 +19,10 @@ export const useExtensionFilters = (extensions:Extension[])=>{
         setActiveFilter(filter)
     },[])
 
+    return{
+        activeFilter,
+        setActiveFilter: handleFIlterChange,
+        filteredExtensions
+    }
+
 }
