@@ -1,14 +1,14 @@
-import {useState, useCallback} from 'react';
+import { useState, useCallback } from "react";
 
-export const useTheme = () =>{
-    const [lightTheme, setLightTheme] = useState(false);
+export const useTheme = () => {
+  const [lightTheme, setLightTheme] = useState(false);
 
-    const toggleTheme = useCallback(()=>{
-        setLightTheme(prev => !prev)
-    }, []);
+  const toggleTheme = useCallback(() => {
+    setLightTheme((prev) => !prev);
+  }, []);
 
-    return{
-        lightTheme,
-        toggleTheme
-    }
-}
+  return {
+    lightTheme,
+    toggleTheme,
+  };
+};
