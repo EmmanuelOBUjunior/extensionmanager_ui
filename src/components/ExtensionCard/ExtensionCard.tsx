@@ -1,6 +1,6 @@
 import { memo, useCallback } from "react";
 import type { Extension } from "../../types/types";
-import { Avatar, Button, Card, Switch } from "antd";
+import { Avatar, Button, Card, ConfigProvider, Switch } from "antd";
 import { useDispatch } from "react-redux";
 import { removeExtension, toggleActive } from "../../store/extensionSlice";
 import "./ExtensionCard.css";
@@ -10,7 +10,7 @@ interface ExtensionCardProps {
 }
 const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
   const dispatch = useDispatch();
-  console.log(extension.logo)
+  console.log(extension.logo);
   const handleRemoveExtension = useCallback(() => {
     dispatch(removeExtension(extension.name));
   }, [extension.name, dispatch]);
@@ -24,7 +24,14 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
   return (
     <Card className="extension-card">
       <Card.Meta
-        avatar={<Avatar src={extension.logo} alt={`${extension.name} logo`} shape="square" size="large"/>}
+        avatar={
+          <Avatar
+            src={extension.logo}
+            alt={`${extension.name} logo`}
+            shape="square"
+            size="large"
+          />
+        }
         title={extension.name}
         className="ant-meta-data"
         description={
@@ -32,14 +39,15 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
         }
       />
       <div className="extension-actions">
-        <Button
-          type="default"
-          className="remove-btn"
-          onClick={handleRemoveExtension}
-          
-        >
-          Remove
-        </Button>
+        <ConfigProvider>
+          <Button
+            type="default"
+            className="remove-btn"
+            onClick={handleRemoveExtension}
+          >
+            Remove
+          </Button>
+        </ConfigProvider>
         <Switch
           checked={extension.isActive}
           onChange={handleToggle}
