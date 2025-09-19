@@ -31,4 +31,6 @@ const AppHeader:React.FC<AppHeaderProps> = memo(({lightTheme, onToggleTheme}) =>
   )
 })
 
+AppHeader.displayName = 'AppHeader'
+
 export default AppHeader
