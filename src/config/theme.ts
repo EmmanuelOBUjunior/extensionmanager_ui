@@ -23,3 +23,25 @@ dark: {
   }
 }as const;
 
+export const getThemeConfig = (lightTheme:boolean):ThemeConfig =>{
+    const colors = lightTheme ? COLORS.light : COLORS.dark;
+
+    return{
+        components:{
+            Layout:{
+                headerBg: colors.headerBg,
+            },
+            Button: {
+        colorPrimary: colors.primary,
+        primaryColor: colors.background,
+        primaryShadow: 'none',
+        colorPrimaryHover: colors.primaryHover,
+        colorPrimaryBorder: colors.primary,
+        colorPrimaryActive: colors.primary,
+        colorPrimaryTextActive: lightTheme 
+          ? 'hsl(0, 0%, 93%)' 
+          : 'hsl(226, 11%, 37%)',
+      },
+        }
+    }
+}
