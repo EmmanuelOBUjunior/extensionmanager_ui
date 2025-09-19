@@ -22,7 +22,6 @@ const AppHeader:React.FC<AppHeaderProps> = memo(({lightTheme, onToggleTheme}) =>
             <p className="app-title">Extensions</p>
         </div>
         <Button
-            type='primary'
             onClick={onToggleTheme}
             className="theme-toggle-button"
             icon={lightTheme ? <MoonOutlined/>: <SunOutlined/>}
