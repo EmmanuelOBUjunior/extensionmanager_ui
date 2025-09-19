@@ -25,6 +25,10 @@
     color: inherit;
 }
 
+.app-title.dark{
+    color: hsl(0, 0%, 78%);
+}
+
 .theme-toogle-btn{
     padding: 18px 14px;
     border-radius: 10px;
