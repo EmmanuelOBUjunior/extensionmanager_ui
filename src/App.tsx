@@ -87,6 +87,72 @@ function App() {
             <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>
             </div>
           </Card></Col>
+            <Col xs={24} md={8}><Card style={{borderRadius: '20px'}}>
+            <Card.Meta
+            avatar = {<Avatar src={logo} />}
+            title = 'DevLens'
+            description = {<p>Quickly inpect page layouts and visualize element boundaries</p>}
+            style={{marginBottom:'30px'}}
+            />
+            <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+            <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>
+            </div>
+          </Card></Col>
+            <Col xs={24} md={8}><Card style={{borderRadius: '20px'}}>
+            <Card.Meta
+            avatar = {<Avatar src={logo} />}
+            title = 'DevLens'
+            description = {<p>Quickly inpect page layouts and visualize element boundaries</p>}
+            style={{marginBottom:'30px'}}
+            />
+            <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+            <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>
+            </div>
+          </Card></Col>
+            <Col xs={24} md={8}><Card style={{borderRadius: '20px'}}>
+            <Card.Meta
+            avatar = {<Avatar src={logo} />}
+            title = 'DevLens'
+            description = {<p>Quickly inpect page layouts and visualize element boundaries</p>}
+            style={{marginBottom:'30px'}}
+            />
+            <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+            <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>
+            </div>
+          </Card></Col>
+            <Col xs={24} md={8}><Card style={{borderRadius: '20px'}}>
+            <Card.Meta
+            avatar = {<Avatar src={logo} />}
+            title = 'DevLens'
+            description = {<p>Quickly inpect page layouts and visualize element boundaries</p>}
+            style={{marginBottom:'30px'}}
+            />
+            <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+            <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>
+            </div>
+          </Card></Col>
+            <Col xs={24} md={8}><Card style={{borderRadius: '20px'}}>
+            <Card.Meta
+            avatar = {<Avatar src={logo} />}
+            title = 'DevLens'
+            description = {<p>Quickly inpect page layouts and visualize element boundaries</p>}
+            style={{marginBottom:'30px'}}
+            />
+            <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+            <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>
+            </div>
+          </Card></Col>
+            <Col xs={24} md={8}><Card style={{borderRadius: '20px'}}>
+            <Card.Meta
+            avatar = {<Avatar src={logo} />}
+            title = 'DevLens'
+            description = {<p>Quickly inpect page layouts and visualize element boundaries</p>}
+            style={{marginBottom:'30px'}}
+            />
+            <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+            <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>
+            </div>
+          </Card></Col>
         </Row>
         </Content>
       </Layout>
