@@ -1,4 +1,4 @@
-import { Header } from "antd/es/layout/layout";
+import { Content, Header } from "antd/es/layout/layout";
 import "./App.css";
 import { Button, ConfigProvider, Layout } from "antd";
 import logo from "./assets/images/logo.svg";
@@ -16,13 +16,14 @@ function App() {
             headerBg: lightTheme ? 'hsl(200, 60%, 99%)' : 'hsl(225, 23%, 24%)',
           },
           Button:{
-            colorPrimary: lightTheme ? 'hsl(0, 0%, 93%)': 'hsl(226, 11%, 37%)',
+            colorPrimary: lightTheme ? 'hsl(200, 60%, 99%)': 'hsl(226, 11%, 37%)',
             primaryColor: lightTheme ? 'hsl(227, 75%, 14%)': 'hsl(200, 60%, 99%)',
             primaryShadow: 'none',
             colorPrimaryHover: lightTheme ? `hsl(217, 61%, 90%)`: `hsl(0, 0%, 78%)`,
             colorPrimaryBorder: lightTheme? 'hsl(3, 71%, 56%)': 'hsl(3, 86%, 64%)',
             colorPrimaryActive: lightTheme? 'hsl(3, 71%, 56%)': 'hsl(3, 86%, 64%)',
             colorPrimaryTextActive: lightTheme? 'hsl(0, 0%, 93%)': 'hsl(226, 11%, 37%)',
+            
             
           }
         }
@@ -47,7 +48,7 @@ function App() {
             />
             <p style={{color: lightTheme? 'hsl(227, 75%, 14%)':'hsl(200, 60%, 99%)', fontWeight: 'bold', fontSize:'20px'}}>Extensions</p>
           </div>
-          <Button type = 'primary' onClick={() => setLightTheme(!lightTheme)} style={{padding:'18px 14px', borderRadius: '10px'}}>
+          <Button type = 'primary' onClick={() => setLightTheme(!lightTheme)} style={{padding:'18px 14px', borderRadius: '10px', backgroundColor: lightTheme ? 'hsl(0, 0%, 93%)': 'hsl(226, 11%, 37%)'}}>
             {lightTheme ? (
               <MoonOutlined size={100} />
             ) : (
@@ -55,6 +56,16 @@ function App() {
             )}
           </Button>
         </Header>
+        <Content style={{marginTop: '30px', width: '80%'}}>
+        <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+          <h2>Extensions List</h2>
+          <div style={{display:'flex', gap:'10px'}}>
+            <Button type="primary" style={{borderRadius: '40px'}}>All</Button>
+            <Button type="primary" style={{borderRadius: '40px'}}>Active</Button>
+            <Button type="primary" style={{borderRadius: '40px'}}>Inactive</Button>
+          </div>
+        </div>
+        </Content>
       </Layout>
     </ConfigProvider>
     </>
