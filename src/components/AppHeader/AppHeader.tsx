@@ -1,4 +1,9 @@
 
+interface AppHeaderProps{
+    lightTheme?: boolean;
+    onToggleTheme?: ()=> void;
+}
+
 const AppHeader = () => {
   return (
     <div>
