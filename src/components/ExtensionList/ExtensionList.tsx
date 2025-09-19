@@ -1,5 +1,5 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
-import React, { useMemo } from 'react';
+import { useMemo } from 'react';
 import { Content } from 'antd/es/layout/layout';
 import { Row, Col } from 'antd';
 import { useSelector } from 'react-redux';
