@@ -5,7 +5,7 @@ const COLORS = {
     primary: "hsl(3, 71%, 56%)",
     primaryHover: "hsl(3, 77%, 44%)",
     default: "hsl(0, 0%, 93%)",
-    secondaryHover: "hsl(226, 11%, 37%)",
+    secondaryHover: "hsl(217, 61%, 90%)",
     background: "hsl(200, 60%, 99%)",
     text: "hsl(227, 75%, 14%)",
     textSecondary: "hsl(226, 11%, 37%)",
