@@ -24,5 +24,4 @@ export const useExtensionFilters = (extensions:Extension[])=>{
         setActiveFilter: handleFIlterChange,
         filteredExtensions
     }
-
 }
