@@ -1,0 +1,18 @@
+.extension-card{
+    border-radius: 20px;
+    height: 100%;
+}
+
+.extension-card .ant-meta-meta{
+    margin-bottom: 30px;
+}
+
+.extension-description{
+    margin: 0;
+}
+
+.extension-actions{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
