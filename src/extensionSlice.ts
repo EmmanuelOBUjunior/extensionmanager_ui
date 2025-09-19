@@ -12,3 +12,6 @@ export const extensionSlice = createSlice({
         removeExtension: (state, action)=>{}
     }
 })
+
+export const {removeExtension} = extensionSlice.actions;
+export default extensionSlice.reducer;
