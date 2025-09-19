@@ -1,25 +1,36 @@
 import { memo } from "react";
-import type { FilterTypes } from "../../types/types"
+import type { FilterTypes } from "../../types/types";
+import { Button } from "antd";
 
-interface FilterButtonsProps{
-    activeFilter: FilterTypes,
-    onFilterChange: (filter: FilterTypes) => void;
+interface FilterButtonsProps {
+  activeFilter: FilterTypes;
+  onFilterChange: (filter: FilterTypes) => void;
 }
 
-const FILTER_OPTIONS=[
-    { key: 'all' as FilterTypes, label: 'All' },
-  { key: 'active' as FilterTypes, label: 'Active' },
-  { key: 'inactive' as FilterTypes, label: 'Inactive' }
-] as const
+const FILTER_OPTIONS = [
+  { key: "all" as FilterTypes, label: "All" },
+  { key: "active" as FilterTypes, label: "Active" },
+  { key: "inactive" as FilterTypes, label: "Inactive" },
+] as const;
 
-const FilterButtons:React.FC<FilterButtonsProps> = memo(({activeFilter, onFilterChange}) => {
+const FilterButtons: React.FC<FilterButtonsProps> = memo(
+  ({ activeFilter, onFilterChange }) => {
+    return (
+      <div className="filter-buttons">
+        {FILTER_OPTIONS.map(({ key, label }) => (
+          <Button
+            key={key}
+            type={activeFilter === key ? "primary" : "default"}
+            className="filter-btn"
+            onClick={() => onFilterChange(key)}
+          >
+            {label}
+          </Button>
+        ))}
+      </div>
+    );
+  }
+);
 
-  return (
-    <div>
-      
-    </div>
-  )
-})
-
-FilterButtons.displayName = 'FilterButtons'
-export default FilterButtons
+FilterButtons.displayName = "FilterButtons";
+export default FilterButtons;
