@@ -24,3 +24,9 @@
     margin: 0;
     color: inherit;
 }
+
+.theme-toogle-btn{
+    padding: 18px 14px;
+    border-radius: 10px;
+    cursor: pointer;
+}
