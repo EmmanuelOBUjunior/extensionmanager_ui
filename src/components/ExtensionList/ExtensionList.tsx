@@ -1,5 +1,5 @@
-// components/ExtensionList/ExtensionList.tsx
-import React, { useMemo } from 'react';
+/* eslint-disable @typescript-eslint/no-explicit-any */
+import { useMemo } from 'react';
 import { Content } from 'antd/es/layout/layout';
 import { Row, Col } from 'antd';
 import { useSelector } from 'react-redux';
@@ -14,7 +14,7 @@ import type { Extension } from '../../types/types';
 // }
 
 const ExtensionList= () => {
-  const extensions = useSelector((state) => state.extensions.extensions);
+  const extensions = useSelector((state: any) => state.extensions.extensions);
   const { activeFilter, setActiveFilter, filteredExtensions } = useExtensionFilters(extensions);
 
   const memoizedExtensions = useMemo(() => 
