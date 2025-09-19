@@ -14,3 +14,7 @@
   margin: 0;
   color: inherit;
 }
+
+.list-title.dark{
+  color: hsl(200, 60%, 99%)
+}
