@@ -1,6 +1,6 @@
 import { Header } from "antd/es/layout/layout";
 import { memo } from "react";
-import logo from "../../assets/images/logo.svg";
+import logo from "/assets/images/logo.svg?url";
 import { Button } from "antd";
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
 import './AppHeader.css'
