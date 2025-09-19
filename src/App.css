@@ -1,13 +1,6 @@
-
-
-/* #root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
-  font-family: "Noto Sans", sans-serif;
-} */
-
-/* .logo-img path{
-  fill: #fff;
-} */
+.app-layout{
+  min-height: 100vh;
+  display:flex;
+  align-items: center;
+  padding: 20px;
+}
