@@ -26,6 +26,7 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
       <Card.Meta
         avatar={<Avatar src={extension.logo} alt={`${extension.name} logo`} />}
         title={extension.name}
+        className="ant-meta-data"
         description={
           <p className="extension-description">{extension.description}</p>
         }
