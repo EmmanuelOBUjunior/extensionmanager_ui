@@ -1,6 +1,6 @@
 import { Content, Header } from "antd/es/layout/layout";
 import "./App.css";
-import { Avatar, Button, Card, ConfigProvider, Flex, Layout, Switch } from "antd";
+import { Avatar, Button, Card, Col, ConfigProvider, Flex, Layout, Row, Switch } from "antd";
 import logo from "./assets/images/logo.svg";
 import { useState } from "react";
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
@@ -28,7 +28,9 @@ function App() {
             padding: 10,
             bodyPadding: 25,
             colorBgContainer: lightTheme ? 'hsl(200, 60%, 99%)': 'hsl(225, 23%, 24%)',
-            colorTextHeading: lightTheme ? `hsl(227, 75%, 14%)` : `hsl(200, 60%, 99%)`
+            colorTextHeading: lightTheme ? `hsl(227, 75%, 14%)` : `hsl(200, 60%, 99%)`,
+            colorTextDescription: lightTheme ? `hsl(226, 11%, 37%)` : `hsl(0, 0%, 78%)`,
+            
           },
           Switch:{
             colorPrimary: lightTheme ? `hsl(3, 71%, 56%)` : `hsl(3, 86%, 64%)`,
@@ -65,7 +67,7 @@ function App() {
           </Button>
         </Header>
         <Content style={{marginTop: '30px', width: '80%'}}>
-        <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+        <div className="list-header" style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
           <h2 style={{color: lightTheme? 'hsl(227, 75%, 14%)':'hsl(200, 60%, 99%)'}}>Extensions List</h2>
           <div style={{display:'flex', gap:'10px'}}>
             <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>All</Button>
@@ -73,19 +75,19 @@ function App() {
             <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Inactive</Button>
           </div>
         </div>
-          <Flex justify="space-between" gap='middle' wrap>
-          <Card style={{width: '30%'}} actions={[<Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>]}>
+          <Row gutter = {[16,16]} justify='start'>
+            <Col xs={24} md={8}><Card style={{borderRadius: '20px'}}>
             <Card.Meta
             avatar = {<Avatar src={logo} />}
             title = 'DevLens'
             description = {<p>Quickly inpect page layouts and visualize element boundaries</p>}
+            style={{marginBottom:'30px'}}
             />
-            
-          </Card>
-          
-          
-          
-        </Flex>
+            <div style={{display:'flex', justifyContent: 'space-between', alignItems: 'center'}}>
+            <Button type="primary" style={{borderRadius: '40px', border: '1px solid #888888'}}>Remove</Button>, <Switch/>
+            </div>
+          </Card></Col>
+        </Row>
         </Content>
       </Layout>
     </ConfigProvider>
