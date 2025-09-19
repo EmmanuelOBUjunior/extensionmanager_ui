@@ -1,0 +1,28 @@
+import { memo, useCallback } from "react"
+import type { Extension } from "../../types/types"
+import { Card } from "antd"
+import { useDispatch } from "react-redux"
+import { removeExtension, toggleActive } from "../../store/extensionSlice"
+
+interface ExtensionCardProps{
+    extension:Extension
+}
+const ExtensionCard:React.FC<ExtensionCardProps> = memo(({extension}) => {
+    const dispatch = useDispatch()
+
+
+    const handleRemoveExtension = useCallback(()=>{
+        dispatch(removeExtension(extension.name))
+    },[extension.name, dispatch])
+
+    const handleToggle = useCallback((checked:boolean)=>{
+        dispatch(toggleActive({name:extension.name, checked}))
+    },[dispatch, extension.name])
+  return (
+    <Card>
+      
+    </Card>
+  )
+})
+
+export default ExtensionCard
