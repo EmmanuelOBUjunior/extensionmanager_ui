@@ -259,7 +259,7 @@ const App: React.FC = () => {
           lightTheme={lightTheme} 
           onToggleTheme={toggleTheme} 
         />
-        <ExtensionList/>
+        <ExtensionList lightTheme={lightTheme}/>
       </Layout>
     </ConfigProvider>
   );
