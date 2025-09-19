@@ -6,6 +6,7 @@ import './FilterButtons.css'
 interface FilterButtonsProps {
   activeFilter: FilterTypes;
   onFilterChange: (filter: FilterTypes) => void;
+  lightTheme?: boolean
 }
 
 const FILTER_OPTIONS = [
@@ -15,14 +16,14 @@ const FILTER_OPTIONS = [
 ] as const;
 
 const FilterButtons: React.FC<FilterButtonsProps> = memo(
-  ({ activeFilter, onFilterChange }) => {
+  ({ activeFilter, onFilterChange ,lightTheme}) => {
     return (
       <div className="filter-buttons">
         {FILTER_OPTIONS.map(({ key, label }) => (
           <Button
             key={key}
             type={activeFilter === key ? "primary" : "default"}
-            className="filter-btn"
+            className={`filter-btn ${!lightTheme && 'dark'}`}
             onClick={() => onFilterChange(key)}
           >
             {label}
