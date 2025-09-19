@@ -3,7 +3,7 @@ import type { Extension } from "../../types/types";
 import { Avatar, Button, Card, Switch } from "antd";
 import { useDispatch } from "react-redux";
 import { removeExtension, toggleActive } from "../../store/extensionSlice";
-import './ExtensionCard.css'
+import "./ExtensionCard.css";
 
 interface ExtensionCardProps {
   extension: Extension;
@@ -49,6 +49,6 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
   );
 });
 
-ExtensionCard.displayName = 'ExtensionCard'
+ExtensionCard.displayName = "ExtensionCard";
 
 export default ExtensionCard;
