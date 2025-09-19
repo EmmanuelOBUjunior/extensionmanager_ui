@@ -20,9 +20,9 @@ const ExtensionList:React.FC<ExtensionListProps> = ({lightTheme}) => {
   const memoizedExtensions = useMemo(() => 
     filteredExtensions.map((extension: Extension) => (
       <Col key={extension.name} xs={24} md={8}>
-        <ExtensionCard extension={extension} />
+        <ExtensionCard extension={extension}  lightTheme = {lightTheme}/>
       </Col>
-    )), [filteredExtensions]
+    )), [filteredExtensions, lightTheme]
   );
 
   return (
