@@ -20,6 +20,7 @@
 .remove-btn{
     border-radius: 40px;
     border: 1px solid #888888;
+    background-color: red;;
 }
 
 .remove-btn:hover{

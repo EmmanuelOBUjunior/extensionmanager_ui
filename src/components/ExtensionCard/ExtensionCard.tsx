@@ -36,6 +36,7 @@ const ExtensionCard: React.FC<ExtensionCardProps> = memo(({ extension }) => {
           type="default"
           className="remove-btn"
           onClick={handleRemoveExtension}
+          
         >
           Remove
         </Button>
