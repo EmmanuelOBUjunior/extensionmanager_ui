@@ -11,9 +11,12 @@ export const extensionSlice = createSlice({
     reducers:{
         removeExtension: (state, action)=>{
             state.extensions = state.extensions.filter(extension =>extension.name !== action.payload)
+        },
+        toggleActive: (state, action)=>{
+
         }
     }
 })
 
-export const {removeExtension} = extensionSlice.actions;
+export const {removeExtension, toggleActive} = extensionSlice.actions;
 export default extensionSlice.reducer;

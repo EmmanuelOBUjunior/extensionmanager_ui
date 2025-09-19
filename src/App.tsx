@@ -16,7 +16,7 @@ import { useState } from "react";
 import { MoonOutlined, SunOutlined } from "@ant-design/icons";
 import { useSelector } from "react-redux";
 import { useDispatch } from "react-redux";
-import { removeExtension } from "./extensionSlice";
+import { removeExtension, toggleActive } from "./extensionSlice";
 
 function App() {
   const [lightTheme, setLightTheme] = useState(false);
@@ -26,6 +26,10 @@ function App() {
 
   const handleRemoveExtension=(name:string)=>{
     dispatch(removeExtension(name))
+  }
+
+  const toggleExtensionState = (checked:boolean)=>{
+    dispatch(toggleActive(checked))
   }
 
   const filterButtons=[
@@ -221,7 +225,7 @@ function App() {
                     >
                       Remove
                     </Button>
-                    , <Switch checked={extension.isActive}/>
+                    , <Switch checked={extension.isActive} onChange={toggleExtensionState}/>
                   </div>
                 </Card>
               </Col>
