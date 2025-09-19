@@ -1,6 +1,6 @@
 import { memo } from "react";
 import type { FilterTypes } from "../../types/types";
-import { Button } from "antd";
+import { Button, ConfigProvider } from "antd";
 import './FilterButtons.css'
 
 interface FilterButtonsProps {
@@ -20,6 +20,7 @@ const FilterButtons: React.FC<FilterButtonsProps> = memo(
     return (
       <div className="filter-buttons">
         {FILTER_OPTIONS.map(({ key, label }) => (
+          <ConfigProvider theme={{inherit:true, components:{Button:{defaultBg: lightTheme? 'hsl(200, 60%, 99%)':'hsla(226, 20%, 21%, 1.00)'}}}}>
           <Button
             key={key}
             type={activeFilter === key ? "primary" : "default"}
@@ -28,6 +29,7 @@ const FilterButtons: React.FC<FilterButtonsProps> = memo(
           >
             {label}
           </Button>
+          </ConfigProvider>
         ))}
       </div>
     );

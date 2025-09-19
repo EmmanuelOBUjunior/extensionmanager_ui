@@ -32,6 +32,7 @@ const ExtensionList:React.FC<ExtensionListProps> = ({lightTheme}) => {
         <FilterButtons 
           activeFilter={activeFilter} 
           onFilterChange={setActiveFilter}
+          lightTheme={lightTheme}
         />
       </div>
       <Row gutter={[16, 16]} justify="start">
