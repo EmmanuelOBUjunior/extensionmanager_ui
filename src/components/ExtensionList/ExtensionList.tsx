@@ -6,16 +6,15 @@ import { useSelector } from 'react-redux';
 import { useExtensionFilters } from '../../hooks/useExtensionFilters';
 import FilterButtons from '../FilterButtons/FilterButtons';
 import ExtensionCard from '../ExtensionCard/ExtensionCard';
-import { RootState } from '../../store/store';
-import { Extension } from '../../types/extension';
 import './ExtensionList.css';
+import type { Extension } from '../../types/types';
 
-interface ExtensionListProps {
-  lightTheme: boolean;
-}
+// interface ExtensionListProps {
+//   lightTheme: boolean;
+// }
 
-const ExtensionList: React.FC<ExtensionListProps> = ({ lightTheme }) => {
-  const extensions = useSelector((state: RootState) => state.extensions.extensions);
+const ExtensionList= () => {
+  const extensions = useSelector((state) => state.extensions.extensions);
   const { activeFilter, setActiveFilter, filteredExtensions } = useExtensionFilters(extensions);
 
   const memoizedExtensions = useMemo(() => 
