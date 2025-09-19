@@ -1,6 +1,6 @@
 import { memo, useCallback } from "react"
 import type { Extension } from "../../types/types"
-import { Card } from "antd"
+import { Avatar, Card } from "antd"
 import { useDispatch } from "react-redux"
 import { removeExtension, toggleActive } from "../../store/extensionSlice"
 
@@ -19,8 +19,13 @@ const ExtensionCard:React.FC<ExtensionCardProps> = memo(({extension}) => {
         dispatch(toggleActive({name:extension.name, checked}))
     },[dispatch, extension.name])
   return (
-    <Card>
-      
+    <Card className="extension-card">
+      <Card.Meta
+      avatar= {<Avatar src={extension.logo} alt= {`${extension.name} logo`}/>}
+      title = {extension.name}
+      description= {<p className="extension-description">{extension.description}</p>}
+      />
+      <div></div>
     </Card>
   )
 })
