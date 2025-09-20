@@ -28,7 +28,10 @@ const FilterButtons: React.FC<FilterButtonsProps> = memo(
                   defaultBg: lightTheme
                     ? "hsl(200, 60%, 99%)"
                     : "hsla(226, 20%, 21%, 1.00)",
-                  defaultHoverColor: lightTheme ? "" : "",
+                  defaultHoverColor: lightTheme
+                    ? "hsl(226, 11%, 37%)"
+                    : "hsl(0, 0%, 78%)",
+                  defaultHoverBg: lightTheme ? "hsla(0, 0%, 98%, 0.50)" : "hsla(0, 2%, 43%, 0.50)",
                 },
               },
             }}
